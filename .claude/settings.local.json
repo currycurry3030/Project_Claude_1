@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la \"C:\\\\Users\\\\qazws\\\\PycharmProjects\\\\Project_Claude_1\\\\js\"\" && ls -la \"C:UsersqazwsPycharmProjectsProject_Claude_1css\"\")",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git init:*)"
+    ]
+  }
+}

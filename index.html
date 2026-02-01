@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tetris</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container">
+        <h1 id="title">TETRIS</h1>
+        <div id="game-area">
+            <canvas id="board-canvas"></canvas>
+            <div id="side-panel">
+                <div class="info-box">
+                    <div class="info-label">SCORE</div>
+                    <div id="score" class="info-value">0</div>
+                </div>
+                <div class="info-box">
+                    <div class="info-label">LEVEL</div>
+                    <div id="level" class="info-value">1</div>
+                </div>
+                <div class="info-box">
+                    <div class="info-label">LINES</div>
+                    <div id="lines" class="info-value">0</div>
+                </div>
+                <div class="info-box">
+                    <div class="info-label">NEXT</div>
+                    <canvas id="next-canvas"></canvas>
+                </div>
+            </div>
+        </div>
+        <div id="controls">
+            <span>← → : Move</span>
+            <span>↑ : Rotate</span>
+            <span>↓ : Soft Drop</span>
+            <span>Space : Hard Drop</span>
+            <span>P : Pause</span>
+        </div>
+    </div>
+
+    <script src="js/constants.js"></script>
+    <script src="js/tetromino.js"></script>
+    <script src="js/board.js"></script>
+    <script src="js/renderer.js"></script>
+    <script src="js/input.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

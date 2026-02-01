@@ -1,0 +1,136 @@
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0f0f1a;
+    color: #ffffff;
+    font-family: 'Segoe UI', 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+/* Game Container */
+#game-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+#title {
+    font-size: 48px;
+    font-weight: 900;
+    letter-spacing: 12px;
+    background: linear-gradient(180deg, #00d4ff, #7b2fff, #ff2d95);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: none;
+    filter: drop-shadow(0 0 20px rgba(123, 47, 255, 0.4));
+}
+
+/* Game Area */
+#game-area {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+#board-canvas {
+    border: 2px solid #3a3a5c;
+    border-radius: 4px;
+    background-color: #1a1a2e;
+    box-shadow: 0 0 30px rgba(123, 47, 255, 0.15),
+                inset 0 0 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Side Panel */
+#side-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 140px;
+}
+
+.info-box {
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    border: 1px solid #3a3a5c;
+    border-radius: 8px;
+    padding: 12px 16px;
+    text-align: center;
+}
+
+.info-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #7b8ab8;
+    margin-bottom: 6px;
+}
+
+.info-value {
+    font-size: 28px;
+    font-weight: 700;
+    color: #00d4ff;
+    font-variant-numeric: tabular-nums;
+}
+
+#next-canvas {
+    display: block;
+    margin: 8px auto 0;
+    background-color: transparent;
+}
+
+/* Controls */
+#controls {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    font-size: 13px;
+    color: #5a6088;
+    letter-spacing: 0.5px;
+}
+
+#controls span {
+    padding: 4px 10px;
+    border: 1px solid #2a2a4a;
+    border-radius: 4px;
+    background: #12121f;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    #title {
+        font-size: 32px;
+        letter-spacing: 8px;
+    }
+
+    #game-area {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #side-panel {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        min-width: auto;
+    }
+
+    .info-box {
+        min-width: 100px;
+    }
+
+    #controls {
+        font-size: 11px;
+        gap: 8px;
+    }
+}
